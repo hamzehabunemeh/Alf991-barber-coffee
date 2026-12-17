@@ -190,8 +190,8 @@ html[lang=ar] .ph .big{font-weight:700;letter-spacing:0;line-height:1.3;font-siz
 .tri.port button{aspect-ratio:9/15}
 @media (max-width:640px){.tri.land{grid-template-columns:1fr}.tri.land button:first-child{aspect-ratio:3/2}.tri.port{grid-template-columns:1fr 1fr}.tri.port button:first-child{grid-column:1/-1;aspect-ratio:3/4}}
 .lb{position:fixed;inset:0;z-index:100;background:rgba(6,5,4,.96);display:none;place-items:center;padding:20px;cursor:zoom-out}
-.lb.on{display:grid}
-.lb img{max-height:92vh;max-width:96vw;object-fit:contain;border:1px solid var(--gold-lo);padding:8px;background:#000}
+.lb.on{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.lb img{box-sizing:border-box;max-height:calc(100dvh - 40px);max-width:calc(100vw - 40px);width:auto;height:auto;justify-self:center;align-self:center;object-fit:contain;border:1px solid var(--gold-lo);padding:8px;background:#000}
 
 /* service menu */
 .menu{display:grid;grid-template-columns:1fr 1fr;gap:56px 64px}
